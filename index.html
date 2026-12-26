@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RS Final Exam Vocabulary Words</title>
+<style>
+:root{--bg:#faf9f5;--card:#fff;--ink:#2b2926;--sub:#7a7468;--line:#ebe6da;--ac:#d97757;--acs:#fbeee8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--t1:#fbeee8;--s1:#c4552f;--t2:#fdf1d9;--s2:#b07a0a;--t3:#e6f3ea;--s3:#2f8a55;--t4:#e2f1f3;--s4:#238090;--t5:#e9edf8;--s5:#4a62b8;--t6:#f0e9f7;--s6:#8450b5;--t7:#fbe6ee;--s7:#c23d6b;--t8:#efe9dc;--s8:#857449}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1f1e1c;--card:#2a2825;--ink:#f0eee6;--sub:#b3ad9f;--line:#3b3833;--ac:#e8896a;--acs:#3a2a24;--t1:#40271f;--s1:#ff9a78;--t2:#3d3216;--s2:#f0c060;--t3:#1d3427;--s3:#7fd6a0;--t4:#1a3338;--s4:#6cc8d8;--t5:#252b45;--s5:#9fb2f5;--t6:#32264a;--s6:#c9a4ee;--t7:#432533;--s7:#ff93b5;--t8:#3a3427;--s8:#d4c28f}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1f1e1c;--card:#2a2825;--ink:#f0eee6;--sub:#b3ad9f;--line:#3b3833;--ac:#e8896a;--acs:#3a2a24;--t1:#40271f;--s1:#ff9a78;--t2:#3d3216;--s2:#f0c060;--t3:#1d3427;--s3:#7fd6a0;--t4:#1a3338;--s4:#6cc8d8;--t5:#252b45;--s5:#9fb2f5;--t6:#32264a;--s6:#c9a4ee;--t7:#432533;--s7:#ff93b5;--t8:#3a3427;--s8:#d4c28f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;padding:20px 16px 40px}
+.page{max-width:1100px;margin:0 auto}
+header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:16px}
+h1{margin:0;font-size:26px;letter-spacing:.3px}
+h1 span{color:var(--ac)}
+.sub{color:var(--sub);font-size:14px;margin-top:4px}
+.tabs{display:inline-flex;background:var(--acs);border-radius:12px;padding:4px;gap:4px;margin-bottom:16px}
+button{font:inherit;cursor:pointer;border:0;background:transparent;color:var(--ink);border-radius:9px;padding:8px 18px}
+.tabs button{font-weight:600;color:var(--sub)}
+.tabs button.on{background:var(--ac);color:#fff}
+.act{background:var(--card);border:1px solid var(--line)}
+.act.p{background:var(--ac);border-color:var(--ac);color:#fff}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;align-items:center}
+.legend{display:flex;flex-wrap:wrap;gap:6px;margin-left:auto}
+.chip{font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px}
+.W1{background:var(--t1);color:var(--s1)}.W2{background:var(--t2);color:var(--s2)}.W4{background:var(--t4);color:var(--s4)}.W3{background:var(--t3);color:var(--s3)}.W5{background:var(--t5);color:var(--s5)}.W6{background:var(--t6);color:var(--s6)}.W7{background:var(--t7);color:var(--s7)}
+.pane{display:none}.pane.on{display:block}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.6}
+th{background:var(--acs);color:var(--ac);text-align:left;padding:10px 12px;font-size:13px;white-space:nowrap}
+td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:top}
+td.w{font-weight:700;font-size:16px;white-space:nowrap}
+td.pos{color:var(--sub);font-style:italic;white-space:nowrap}
+td.zh{font-weight:600}
+td.dz{color:var(--sub)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.card{perspective:900px;height:250px;cursor:pointer}
+.in{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
+.card.open .in{transform:rotateY(180deg)}
+.card .f,.card .b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:16px}
+.card .f{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c);gap:12px}
+.card .f .no{font-size:13px;color:var(--sub);margin-bottom:4px}
+.card .f button{width:100%;background:var(--t);color:var(--c);font-weight:700;padding:11px 8px}
+.card .b{transform:rotateY(180deg);background:var(--t);border:1px solid var(--line);gap:10px;line-height:1.7;overflow:auto}
+.card .b .wd{font-size:24px;font-weight:800;color:var(--c);line-height:1.3}
+.card .b .ps{font-size:13px;color:var(--sub);font-style:italic}
+.card .b .zh{font-size:16px;font-weight:700}
+.card .b .df{font-size:13.5px;color:var(--ink)}
+.card .b .dz{font-size:13.5px;color:var(--sub)}
+.card .b hr{width:40%;border:0;border-top:1px solid var(--line);margin:2px 0}
+.sub2{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.sub2 button{background:var(--card);border:1px solid var(--line);font-weight:600;color:var(--sub)}
+.sub2 button.on{background:var(--ac);border-color:var(--ac);color:#fff}
+.qhead{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:14px;color:var(--sub);font-size:14px}
+.qi{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--line);border-radius:12px;padding:14px;margin-bottom:12px}
+.qi.ok{border-left-color:var(--s3)}.qi.bad{border-left-color:var(--s7)}
+.qno{width:30px;height:30px;border-radius:50%;background:var(--acs);color:var(--ac);font-weight:800;display:flex;align-items:center;justify-content:center;flex:none}
+.qb{flex:1;line-height:1.7;min-width:0}
+.qb input{width:100%;max-width:340px;margin-top:8px;padding:9px 12px;font:inherit;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.qb input:focus{outline:2px solid var(--ac)}
+.df{color:var(--ink)}.dz{color:var(--sub)}
+.tag{font-size:12.5px;color:var(--sub);font-style:italic}
+.ex{margin-top:10px;padding:10px 12px;background:var(--acs);border-radius:10px;font-size:14px}
+.sen{font-size:16px;line-height:2.1}
+.slot{display:inline-block;min-width:110px;text-align:center;border-bottom:2px dashed var(--ac);padding:0 8px;color:var(--ac);font-weight:700;cursor:pointer}
+.slot.fill{border-bottom-style:solid;background:var(--acs);border-radius:6px}
+.bank{display:flex;flex-wrap:wrap;gap:8px;padding:12px;margin-bottom:14px;background:var(--acs);border:1px dashed var(--ac);border-radius:12px;min-height:52px}
+.chip2{padding:6px 14px;background:var(--card);border:1px solid var(--ac);color:var(--ac);border-radius:99px;font-weight:700;cursor:grab;user-select:none}
+.chip2.sel{background:var(--ac);color:#fff}
+.score{font-size:20px;font-weight:800;color:var(--ac);margin-bottom:12px}
+.big{display:block;margin:16px auto;padding:12px 28px}
+.empty{padding:40px;text-align:center;color:var(--sub)}
+.wd2{font-size:20px;color:var(--ac)}
+.chip2,.slot.fill{touch-action:none;user-select:none;-webkit-user-select:none}
+.slot{min-height:1.9em;min-width:120px;vertical-align:middle;user-select:none;-webkit-user-select:none}
+.slot.hot{background:var(--acs);outline:2px solid var(--ac);border-radius:6px}
+.ghost{position:fixed;z-index:99;pointer-events:none;transform:translate(-50%,-130%);background:var(--ac);color:#fff;box-shadow:0 6px 16px rgba(0,0,0,.28)}
+.chip2{cursor:pointer;touch-action:manipulation}
+.slot.act{outline:2px solid var(--ac);background:var(--acs);border-radius:6px}
+.chip2.used{text-decoration:line-through;opacity:.5}
+.chip2{cursor:default}
+select.dd{font:inherit;padding:3px 8px;border:1px solid var(--ac);border-radius:8px;background:var(--card);color:var(--ink);min-width:130px;margin:0 4px}
+.W10{background:var(--t1);color:var(--s1)}.W11{background:var(--t2);color:var(--s2)}.W12{background:var(--t3);color:var(--s3)}.W13{background:var(--t4);color:var(--s4)}.W14{background:var(--t5);color:var(--s5)}.W15{background:var(--t6);color:var(--s6)}.W16{background:var(--t7);color:var(--s7)}.W17{background:var(--t8);color:var(--s8)}
+@media print{
+@page{size:A4;margin:10mm}
+body{background:#fff;color:#000;padding:0}
+.tabs,.act,#p2,#p3{display:none!important}
+#p1{display:block!important}
+.wrap{border:0;overflow:visible}
+table{font-size:10pt}
+tr{page-break-inside:avoid}
+thead{display:table-header-group}
+*{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<div class="page screen">
+<header>
+<div><h1>RS Final Exam <span>Vocabulary Words</span></h1><div class="sub">W10–W17 · 共 80 個單字 · Airborn、The Secret Garden</div></div>
+<button class="act p" onclick="window.print()">🖨 列印</button>
+</header>
+<div class="tabs"><button class="on" id="b1" onclick="tab(1)">表格</button><button id="b2" onclick="tab(2)">翻翻卡</button><button id="b3" onclick="tab(3)">測驗</button></div>
+<div class="pane on" id="p1">
+<div class="wrap"><table>
+<thead><tr><th>週</th><th>單字</th><th>詞性</th><th>中文</th><th>英文定義</th><th>定義翻譯</th><th>例句</th></tr></thead>
+<tbody id="tb"></tbody></table></div>
+</div>
+<div class="pane" id="p2">
+<div class="bar">
+<button class="act p" onclick="all_(true)">全部打開</button>
+<button class="act" onclick="all_(false)">全部關上</button>
+<div class="legend"><span class="chip W10">W10</span><span class="chip W11">W11</span><span class="chip W12">W12</span><span class="chip W13">W13</span><span class="chip W14">W14</span><span class="chip W15">W15</span><span class="chip W16">W16</span><span class="chip W17">W17</span></div>
+</div>
+<div class="grid" id="gd"></div>
+</div>
+<div class="pane" id="p3"><div id="qz"></div></div>
+</div>
+<script>
+var D=[["W10", "panic", "n.", "恐慌、驚慌", "Panic is a feeling of strong fear that leaves someone unable to think clearly.", "恐慌是一種強烈的恐懼感，讓人無法清楚思考。", "When the hero of the movie was in danger, the audience had a feeling of panic."], ["W10", "favorable", "adj.", "有利的、讚許的", "Something that is favorable gives a benefit or contributes to success.", "有利的事物會帶來好處或有助於成功。", "He always makes a favorable impression because he is so friendly."], ["W10", "porthole", "n.", "舷窗", "A porthole is a small round window on a ship.", "舷窗是船上的小圓窗。", "I looked out the porthole in my cabin as the ship approached land."], ["W10", "densely", "adv.", "密集地、濃密地", "If something is covered densely, the covering is so thick that it is difficult to see through.", "如果某物被 densely 覆蓋，表示覆蓋物非常厚，很難看穿。", "The ivy densely covered the house making it hard to see the window."], ["W10", "reasonable", "adj.", "合理的", "If something is reasonable, it is logical and easy to understand.", "如果某事 reasonable，就是合乎邏輯且容易理解。", "It is reasonable for this father to think that his son knocked over the plant pot and spilled dirt on the ground."], ["W10", "delirious", "adj.", "神智不清的、譫妄的", "When someone is delirious, he or she is confused due to fever or illness.", "當某人 delirious 時，他或她因發燒或生病而意識混亂。", "What illness was the cause of the character’s delirious feeling?"], ["W10", "projected", "v.", "投射、放映", "When something is projected, light makes its image appear on another surface.", "某物被 projected 時，是光線讓它的影像出現在另一個表面上。", "Why does a movie that is projected in 3-D seem so real?"], ["W10", "contents", "n.", "內容、目錄", "The contents of a document are the topics or subjects it includes.", "文件的內容是它所包含的主題或題材。", "Do you read the table of contents before you read a book?"], ["W10", "deficiencies", "n.", "缺陷、不足", "If something has deficiencies, it has weaknesses.", "如果某物有 deficiencies，表示它有弱點。", "Whole-grain pasta is a nutritious food in many ways, but it has some vitamin and mineral deficiencies."], ["W10", "prose", "n.", "散文", "Unlike poetry, prose is “ordinary writing,” in the form of sentences and paragraphs.", "與詩不同，散文是以句子和段落形式寫成的「一般文字」。", "Which do you like better, prose or poetry?"], ["W11", "uneducated", "adj.", "未受教育的", "Having had little or no formal education at a school; showing a lack of education.", "在學校很少或沒有受過正式教育；顯示缺乏教育。", "The uneducated man found it difficult to find a well-paid job."], ["W11", "undecided", "adj.", "未決定的", "Unable to make a choice.", "無法做出選擇。", "I’m still undecided about who to vote for."], ["W11", "nonsense", "n.", "胡說八道、廢話", "Ideas, statements or beliefs that you think are silly or not true.", "你認為愚蠢或不真實的想法、說法或信念。", "Don’t listen to him. He is talking nonsense again!"], ["W11", "nonstick", "adj.", "不沾的", "A pan covered with a substance that prevents food from sticking to it.", "鍋子表面塗有一層物質，能防止食物黏在上面。", "My mom has plenty of nonstick pans."], ["W11", "disown", "v.", "與…斷絕關係、不承認", "To decide that you no longer want to be connected with or responsible for somebody or something.", "決定不再與某人或某事有關聯或負責。", "The girl’s family disowned her for marrying an old man who was twice her age."], ["W11", "disuse", "n.", "廢棄、不再使用", "A situation in which something is no longer being used.", "某物不再被使用的情況。", "The typewriter fell into disuse twenty years ago."], ["W11", "dusty", "adj.", "滿是灰塵的", "To be covered in dust.", "被灰塵覆蓋。", "I wiped the dusty desk clean with a wet rag."], ["W11", "sandy", "adj.", "多沙的", "To be covered in sand.", "被沙覆蓋。", "I love the sandy beaches along the coast of Thailand."], ["W11", "readily", "adv.", "輕易地、迅速地", "Quickly and without difficulty.", "快速且毫無困難地。", "All ingredients are readily available from your local store."], ["W11", "smoothly", "adv.", "順利地、流暢地", "Without problems or difficulties.", "沒有問題或困難地。", "Today’s lesson went smoothly. The students understood everything."], ["W12", "news", "n.", "新聞、消息", "Information about something that has happened recently.", "關於最近發生事情的資訊。", "Do you want the good news or the bad news first?"], ["W12", "youth", "n.", "青少年、青春時期", "The time of life when a person is young.", "一個人年輕的時期。", "The youth today are used to using electronic devices."], ["W12", "soon", "adv.", "很快、不久", "In a short time from now, or a short time after something else has happened.", "從現在起不久之後，或某事發生後不久。", "He promises to visit again soon."], ["W12", "true", "adj.", "真實的、正確的", "Something is correct or not false.", "某事是正確的、不是假的。", "The novel is based on a true story."], ["W12", "stew", "n.", "燉菜、燉肉", "A dish of meat and/or vegetables cooked slowly in liquid.", "肉和／或蔬菜在湯汁中慢慢煮成的菜餚。", "Mother cooks great stews."], ["W12", "choose", "v.", "選擇", "To decide which thing or person you want out of the ones that are available.", "從可選擇的事物或人中決定你要哪一個。", "There are several different options you can choose."], ["W12", "weak", "adj.", "虛弱的、無力的", "Not physically strong.", "身體不強壯。", "I was too weak to carry all the books by myself."], ["W12", "loose", "adj.", "鬆的、鬆動的", "Not fixed where it should be or able to become separated from something.", "沒有固定在應在的位置，或能與某物分離。", "My loose tooth fell out while I was sleeping."], ["W12", "dialogue", "n.", "對話", "A conversation in a book, play or film.", "書、戲劇或電影中的對話。", "We use speech marks to show dialogue when we write."], ["W12", "climax", "n.", "高潮", "The most exciting or important event in a story.", "故事中最刺激或最重要的事件。", "Everything changes at the climax of a story."], ["W13", "exclude", "v.", "排除、不包括", "To deliberately not include something in what you are doing or considering.", "刻意不把某事物納入你正在做或考慮的事情中。", "The naughty student was excluded from the lesson and had to stand outside the classroom."], ["W13", "newspaper", "n.", "報紙", "A set of large printed sheets of paper, or a website, containing news.", "一疊印有新聞的大張紙，或是一個新聞網站。", "Dad reads a newspaper every morning."], ["W13", "routine", "n.", "例行公事、日常作息", "The normal order and way in which you regularly do things.", "你定期做事情的正常順序與方式。", "Try to make exercise a part of your daily routine."], ["W13", "bassoon", "n.", "低音管、巴松管", "A musical instrument of the woodwind group. It is like a large wooden tube in shape with a double reed that you blow into, and produces notes with a low sound.", "木管樂器家族的一員。形狀像大型木管，有一個要吹入的雙簧片，能發出低沉的音。", "Not many people can play the bassoon."], ["W13", "interview", "v./n.", "面試、訪談", "A formal meeting at which somebody is asked questions to see if they are suitable for a particular job, or for a course of study at a college or university.", "一場正式會面，會問某人問題，以了解他是否適合某份工作，或大學的某個課程。", "I had to answer a lot of questions at the interview for the job."], ["W13", "review", "v./n.", "複習、檢討", "To think or talk about something again in order to make changes to it or to remember it.", "再次思考或談論某事，以便修改或記住它。", "Don’t forget to review for your test tomorrow."], ["W13", "confusing", "adj.", "令人困惑的", "Difficult to understand or not clear.", "難以理解或不清楚。", "The students didn’t know what to do because the directions were confusing."], ["W13", "rescue", "v./n.", "營救、救援", "To save somebody/something from a dangerous or harmful situation.", "把人或物從危險或有害的情況中救出來。", "The lifeguard rescued the boy when he had trouble swimming in the ocean."], ["W13", "foreword", "n.", "前言、序", "A short introduction at the beginning of a book, usually written by a person other than the author.", "書本開頭的簡短介紹，通常由作者以外的人撰寫。", "The foreword explained the author’s purpose for writing the book."], ["W13", "journal", "n.", "日記、期刊", "A diary.", "日記。", "Many people keep a journal to record the day’s events."], ["W14", "mysterious", "adj.", "神秘的、難以理解的", "Something that is mysterious is not fully understood or explainable.", "神秘的東西是無法被完全理解或解釋的。", "Nobody knows what is in the mysterious box."], ["W14", "matted", "adj.", "糾結成團的、打結的", "Something that is matted is a tangled mess.", "matted 的東西是一團纏在一起的亂線。", "The dog’s fur was so matted that we had to cut all the dog’s fur off."], ["W14", "tendrils", "n.", "捲鬚", "Tendrils of plants are long, thin sections that often twist around another plant.", "植物的捲鬚是細長的部分，常會纏繞在另一株植物上。", "The plant had long tendrils that wrapped around the other plants."], ["W14", "fastenings", "n.", "扣件、繫緊物", "Fastenings attach objects to other things.", "扣件把物品固定在其他東西上。", "Dad repaired the fastenings that attached the door to the frame."], ["W14", "awakening", "adj.", "喚醒的、醒來的", "If you are awakening someone, you are waking him or her from sleep.", "如果你正在 awakening 某人，就是把他或她從睡夢中叫醒。", "The child began awakening at sunrise."], ["W14", "mansion", "n.", "大宅、豪宅", "A large, impressive house.", "一棟大而氣派的房子。", "England has many old mansions in the countryside."], ["W14", "robin", "n.", "知更鳥", "A small brown European bird with a red breast.", "一種歐洲的小型褐色鳥，胸前是紅色的。", "The robin twittered happily in the garden."], ["W14", "orchard", "n.", "果園", "A piece of land in which fruit trees are grown.", "種植果樹的一塊土地。", "The orchard is full of trees growing different kinds of apples and pears."], ["W14", "arches", "n.", "拱門、拱形結構", "Curved structures that support the weight of something above it.", "彎曲的結構，用來支撐上方物體的重量。", "There is a bridge with three arches near my house."], ["W14", "mantle", "n.", "覆蓋層、披風", "A layer of something that covers a surface.", "覆蓋在表面上的一層東西。", "In winter I love to see hills with a mantle of snow."], ["W15", "bounced", "v.", "彈跳、反彈", "If something bounces, it moves quickly away from a surface it has just hit or you make it do this.", "東西撞到表面後迅速彈開，或你讓它這樣做，就是 bounce。", "I bounced the ball three times and threw it into the hoop."], ["W15", "author", "n.", "作者、作家", "A person who writes books.", "寫書的人。", "The film is based on a novel written by a French author."], ["W15", "rejoiced", "v.", "歡欣、高興", "To show great happiness about something.", "對某事表現出極大的喜悅。", "We rejoiced when we heard school was cancelled because of a typhoon."], ["W15", "loyal", "adj.", "忠誠的", "Remaining constant in your support of somebody or something.", "對某人或某事始終如一地支持。", "The loyal soldiers fought bravely for their country."], ["W15", "grow", "v.", "成長、增加", "To increase in size, number, strength or quality.", "在大小、數量、強度或品質上增加。", "The plant will grow into a tree eventually."], ["W15", "ocean", "n.", "海洋", "The mass of salt water that covers most of the earth’s surface.", "覆蓋地球大部分表面的大片鹽水。", "The biggest ocean is the Pacific."], ["W15", "sprout", "v.", "發芽、長出", "When plants or seed produces new leaves or buds; to start to grow.", "植物或種子長出新葉或新芽；開始生長。", "Some seeds will sprout in a few days."], ["W15", "pillows", "n.", "枕頭", "Cloth filled with soft material and used to rest your head on in bed.", "填充柔軟材料的布袋，躺在床上時用來枕頭。", "How many pillows do you have on your bed?"], ["W15", "trampoline", "n.", "彈跳床", "A piece of equipment that is used for doing jumps in the air.", "用來在空中跳躍的器材。", "Some kids have a trampoline in their back yards."], ["W15", "thrilled", "adj.", "興奮的、非常高興的", "Very excited and pleased.", "非常興奮又開心。", "I was thrilled when I passed the English test."], ["W16", "pronounce", "v.", "發音", "To make the sound of a word or letter in a particular way.", "以特定方式發出單字或字母的聲音。", "It is difficult to pronounce some words in English correctly."], ["W16", "scoundrel", "n.", "惡棍、無賴", "A man who treats other people badly, especially by not being honest or moral.", "對別人很壞的男人，尤指不誠實或不道德。", "The scoundrel disappeared with everyone’s money and was never seen again."], ["W16", "snowplow", "n.", "除雪機（車）", "A vehicle or machine for cleaning snow from roads.", "用來清除道路積雪的車輛或機器。", "You can often see snowplows on the roads in Canada in winter."], ["W16", "withdrawal", "n.", "提款、撤回", "The act of taking an amount of money out of your bank account.", "從銀行帳戶中領出一筆錢的行為。", "I made a large withdrawal yesterday to buy a new car."], ["W16", "astronaut", "n.", "太空人", "Someone who travels in space.", "在太空旅行的人。", "Neil Armstrong was the first astronaut to walk on the moon."], ["W16", "auction", "n.", "拍賣", "A public sale in which things are sold to the person who offers the most money for them.", "公開的銷售，東西賣給出價最高的人。", "The painting sold for millions in the auction."], ["W16", "moisture", "n.", "濕氣、水分", "Very small drops of water or other liquid that are present in the air or on a surface.", "存在於空氣中或物體表面的極小水滴或其他液體。", "The plant's roots draw moisture from the soil."], ["W16", "pointless", "adj.", "無意義的、徒勞的", "Having no purpose or not worth doing.", "沒有目的或不值得做。", "It is pointless trying to fly if you don’t have wings."], ["W16", "annoying", "adj.", "惱人的、煩人的", "Making somebody feel slightly angry.", "讓人覺得有點生氣的。", "Some students are very annoying."], ["W16", "spaghetti", "n.", "義大利麵", "Pasta in the shape of long thin pieces that look like string when they are cooked.", "煮熟後像細繩子一樣的長條細麵。", "Spaghetti in Italy is delicious."], ["W17", "orphan", "n.", "孤兒", "A child whose parents are dead.", "父母已過世的孩子。", "He was an orphan and lived with his uncle."], ["W17", "abandoned", "adj.", "被遺棄的、廢棄的", "Left and no longer wanted, used or needed.", "被丟下、不再被需要或使用的。", "There was an abandoned supermarket trolley in the middle of the road."], ["W17", "scent", "n.", "香味、氣味", "The pleasant smell that something has.", "某物散發出的宜人氣味。", "The air was filled with the scent of wild flowers."], ["W17", "curious", "adj.", "好奇的", "Having a strong desire to know about something.", "強烈想了解某事。", "He is such a curious boy and is always asking questions."], ["W17", "ivy", "n.", "常春藤", "A climbing plant with dark green shiny leaves.", "一種葉子深綠有光澤的攀緣植物。", "Many houses in the country are covered with ivy."], ["W17", "breathless", "adj.", "喘不過氣的", "Having difficulty breathing.", "呼吸困難。", "I was breathless after climbing 8 flights of stairs to the gym."], ["W17", "adorable", "adj.", "可愛的、討人喜愛的", "Very attractive and easy to feel love for.", "非常吸引人、讓人容易喜愛。", "The cute puppy looked adorable, and I wanted to take him home."], ["W17", "untrimmed", "adj.", "未修剪的、雜亂生長的", "Uncut or overgrown.", "沒有修剪的或長得過長的。", "My father’s beard was untrimmed and needed cutting. He looked like a homeless man!"], ["W17", "curtain", "n.", "窗簾", "A piece of cloth that is hung to cover a window.", "掛起來遮住窗戶的一塊布。", "It was ten in the morning but the curtains were still drawn."], ["W17", "delight", "n.", "愉悅、樂趣", "A feeling of great pleasure and joy.", "極大的愉快與喜悅的感覺。", "This guitar is a delight to play."]];
+var WK=["W10","W11","W12","W13","W14","W15","W16","W17"];
+function speak(t){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t);u.lang="en-US";u.rate=.9;speechSynthesis.speak(u)}catch(e){}}
+function tab(n){[1,2,3].forEach(function(i){document.getElementById("p"+i).classList.toggle("on",i==n);document.getElementById("b"+i).classList.toggle("on",i==n)})}
+var tb=document.getElementById("tb"),gd=document.getElementById("gd");
+D.forEach(function(d,i){
+d.n=i+1;
+var tr=document.createElement("tr");
+tr.innerHTML="<td><span class='chip "+d[0]+"'>"+d[0]+"</span></td><td class='w'>"+d[1]+"</td><td class='pos'>"+d[2]+"</td><td class='zh'>"+d[3]+"</td><td>"+d[4]+"</td><td class='dz'>"+d[5]+"</td><td>"+d[6]+"</td>";
+tb.appendChild(tr);
+var c=document.createElement("div");c.className="card";var ci=WK.indexOf(d[0])+1;c.style.setProperty("--c","var(--s"+ci+")");c.style.setProperty("--t","var(--t"+ci+")");
+c.innerHTML="<div class='in'><div class='f'><div class='no'>"+d[0]+" · "+(i+1)+" / "+D.length+"</div><button data-s='"+i+"' data-k='w'>🔊 朗讀單字</button><button data-s='"+i+"' data-k='d'>🔊 朗讀定義</button></div><div class='b'><div class='wd'>"+d[1]+"</div><div class='ps'>"+d[2]+"</div><div class='zh'>"+d[3]+"</div><hr><div class='df'>"+d[4]+"</div><div class='dz'>"+d[5]+"</div></div></div>";
+c.onclick=function(e){var b=e.target.closest("button");if(b){e.stopPropagation();var x=D[b.dataset.s];speak(b.dataset.k=="w"?x[1]:x[4]);return}c.classList.toggle("open")};
+gd.appendChild(c);
+});
+function all_(o){document.querySelectorAll(".card").forEach(function(c){c.classList.toggle("open",o)})}
+
+var S={"panic": ["When the hero of the movie was in danger, the audience had a feeling of ___."], "favorable": ["He always makes a ___ impression because he is so friendly."], "porthole": ["I looked out the ___ in my cabin as the ship approached land."], "densely": ["The ivy ___ covered the house making it hard to see the window."], "reasonable": ["It is ___ for this father to think that his son knocked over the plant pot and spilled dirt on the ground."], "delirious": ["What illness was the cause of the character’s ___ feeling?"], "projected": ["Why does a movie that is ___ in 3-D seem so real?"], "contents": ["Do you read the table of ___ before you read a book?"], "deficiencies": ["Whole-grain pasta is a nutritious food in many ways, but it has some vitamin and mineral ___."], "prose": ["Which do you like better, ___ or poetry?"], "uneducated": ["The ___ man found it difficult to find a well-paid job."], "undecided": ["I’m still ___ about who to vote for."], "nonsense": ["Don’t listen to him. He is talking ___ again!"], "nonstick": ["My mom has plenty of ___ pans."], "disown": ["The girl’s family ___ her for marrying an old man who was twice her age."], "disuse": ["The typewriter fell into ___ twenty years ago."], "dusty": ["I wiped the ___ desk clean with a wet rag."], "sandy": ["I love the ___ beaches along the coast of Thailand."], "readily": ["All ingredients are ___ available from your local store."], "smoothly": ["Today’s lesson went ___. The students understood everything."], "news": ["I have good ___ to share with you today."], "youth": ["The ___ today are used to using electronic devices."], "soon": ["He promises to visit again ___."], "true": ["The novel is based on a ___ story."], "stew": ["Mother cooks great ___."], "choose": ["There are several different options you can ___."], "weak": ["I was too ___ to carry all the books by myself."], "loose": ["My ___ tooth fell out while I was sleeping."], "dialogue": ["We use speech marks to show ___ when we write."], "climax": ["Everything changes at the ___ of a story."], "exclude": ["The naughty student was ___ from the lesson and had to stand outside the classroom."], "newspaper": ["Dad reads a ___ every morning."], "routine": ["Try to make exercise a part of your daily ___."], "bassoon": ["Not many people can play the ___."], "interview": ["I had to answer a lot of questions at the ___ for the job."], "review": ["Don’t forget to ___ for your test tomorrow."], "confusing": ["The students didn’t know what to do because the directions were ___."], "rescue": ["The lifeguard ___ the boy when he had trouble swimming in the ocean."], "foreword": ["The ___ explained the author’s purpose for writing the book."], "journal": ["Many people keep a ___ to record the day’s events."], "mysterious": ["Nobody knows what is in the ___ box."], "matted": ["The dog’s fur was so ___ that we had to cut all the dog’s fur off."], "tendrils": ["The plant had long ___ that wrapped around the other plants."], "fastenings": ["Dad repaired the ___ that attached the door to the frame."], "awakening": ["The child began ___ at sunrise."], "mansion": ["England has many old ___ in the countryside."], "robin": ["The ___ twittered happily in the garden."], "orchard": ["The ___ is full of trees growing different kinds of apples and pears."], "arches": ["There is a bridge with three ___ near my house."], "mantle": ["In winter I love to see hills with a ___ of snow."], "bounced": ["I ___ the ball three times and threw it into the hoop."], "author": ["The film is based on a novel written by a French ___."], "rejoiced": ["We ___ when we heard school was cancelled because of a typhoon."], "loyal": ["The ___ soldiers fought bravely for their country."], "grow": ["The plant will ___ into a tree eventually."], "ocean": ["The biggest ___ is the Pacific."], "sprout": ["Some seeds will ___ in a few days."], "pillows": ["How many ___ do you have on your bed?"], "trampoline": ["Some kids have a ___ in their back yards."], "thrilled": ["I was ___ when I passed the English test."], "pronounce": ["It is difficult to ___ some words in English correctly."], "scoundrel": ["The ___ disappeared with everyone’s money and was never seen again."], "snowplow": ["You can often see ___ on the roads in Canada in winter."], "withdrawal": ["I made a large ___ yesterday to buy a new car."], "astronaut": ["Neil Armstrong was the first ___ to walk on the moon."], "auction": ["The painting sold for millions in the ___."], "moisture": ["The plant's roots draw ___ from the soil."], "pointless": ["It is ___ trying to fly if you don’t have wings."], "annoying": ["Some students are very ___."], "spaghetti": ["___ in Italy is delicious."], "orphan": ["He was an ___ and lived with his uncle."], "abandoned": ["There was an ___ supermarket trolley in the middle of the road."], "scent": ["The air was filled with the ___ of wild flowers."], "curious": ["He is such a ___ boy and is always asking questions."], "ivy": ["Many houses in the country are covered with ___."], "breathless": ["I was ___ after climbing 8 flights of stairs to the gym."], "adorable": ["The cute puppy looked ___, and I wanted to take him home."], "untrimmed": ["My father’s beard was ___ and needed cutting. He looked like a homeless man!"], "curtain": ["It was ten in the morning but the ___ were still drawn."], "delight": ["This guitar is a ___ to play."]};var F={"panic": "panic", "favorable": "favorable", "porthole": "porthole", "densely": "densely", "reasonable": "reasonable", "delirious": "delirious", "projected": "projected", "contents": "contents", "deficiencies": "deficiencies", "prose": "prose", "uneducated": "uneducated", "undecided": "undecided", "nonsense": "nonsense", "nonstick": "nonstick", "disown": "disowned", "disuse": "disuse", "dusty": "dusty", "sandy": "sandy", "readily": "readily", "smoothly": "smoothly", "news": "news", "youth": "youth", "soon": "soon", "true": "true", "stew": "stews", "choose": "choose", "weak": "weak", "loose": "loose", "dialogue": "dialogue", "climax": "climax", "exclude": "excluded", "newspaper": "newspaper", "routine": "routine", "bassoon": "bassoon", "interview": "interview", "review": "review", "confusing": "confusing", "rescue": "rescued", "foreword": "foreword", "journal": "journal", "mysterious": "mysterious", "matted": "matted", "tendrils": "tendrils", "fastenings": "fastenings", "awakening": "awakening", "mansion": "mansions", "robin": "robin", "orchard": "orchard", "arches": "arches", "mantle": "mantle", "bounced": "bounced", "author": "author", "rejoiced": "rejoiced", "loyal": "loyal", "grow": "grow", "ocean": "ocean", "sprout": "sprout", "pillows": "pillows", "trampoline": "trampoline", "thrilled": "thrilled", "pronounce": "pronounce", "scoundrel": "scoundrel", "snowplow": "snowplows", "withdrawal": "withdrawal", "astronaut": "astronaut", "auction": "auction", "moisture": "moisture", "pointless": "pointless", "annoying": "annoying", "spaghetti": "spaghetti", "orphan": "orphan", "abandoned": "abandoned", "scent": "scent", "curious": "curious", "ivy": "ivy", "breathless": "breathless", "adorable": "adorable", "untrimmed": "untrimmed", "curtain": "curtains", "delight": "delight"};
+var Q={mode:1,qs:[],done:false,bank:[],sel:""};
+var WB=[];try{WB=JSON.parse(localStorage.getItem("rsf_wrong")||"[]")}catch(e){}
+function saveWB(){try{localStorage.setItem("rsf_wrong",JSON.stringify(WB))}catch(e){}}
+function shuf(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t}return a}
+function esc(t){return String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;")}
+function mask(d){var st=d[1].replace(/(ed|ing|es|s|d|y)$/,"");return d[4].replace(new RegExp("\\b"+st+"\\w*","gi"),"_____")}
+function setMode(m){Q.mode=m;if(m<4)newQ();else render()}
+function newQ(){
+var wk=WK;
+var pk=shuf(D.filter(function(d){return wk.indexOf(d[0])>=0})).slice(0,10);
+Q.qs=pk.map(function(d){var q={d:d,ans:"",ok:false};if(Q.mode==3){var a=S[d[1]];q.s=a[Math.floor(Math.random()*a.length)];q.f=F[d[1]]||d[1]}return q});
+Q.bank=shuf(pk.map(function(d){return F[d[1]]||d[1]}));Q.sel="";Q.act=0;Q.done=false;render()}
+function qnav(){var n=["① 聽寫拼字","② 定義拼字","③ 例句填空","錯題本 ("+WB.length+")"];return '<div class="sub2">'+n.map(function(t,i){return '<button class="'+(Q.mode==i+1?'on':'')+'" onclick="setMode('+(i+1)+')">'+t+'</button>'}).join("")+'</div>'}
+function render(){
+var h=qnav(),m=Q.mode,el=document.getElementById("qz");
+if(m==4){el.innerHTML=h+wrongHTML();return}
+var info=m==1?"聽朗讀，輸入單字拼法（範圍 W10–W17）":m==2?"看英文定義，輸入單字（範圍 W10–W17）":"用每題空格的下拉選單選擇單字，選過的單字會在 Word Bank 劃上刪除線（範圍 W10–W17）";
+h+='<div class="qhead"><span>'+info+'</span><button class="act p" onclick="newQ()">🔄 重新測驗（重新隨機抽 10 題）</button></div>';
+if(Q.done)h+='<div class="score">得分：'+Q.qs.filter(function(q){return q.ok}).length+' / 10　<span class="tag">答錯的題目已加入錯題本</span></div>';
+if(m==3)h+=bankHTML();
+h+=Q.qs.map(qHTML).join("");
+h+=Q.done?'<button class="act p big" onclick="newQ()">🔄 重新測驗</button>':'<button class="act p big" onclick="submitQ()">送出批改</button>';
+el.innerHTML=h}
+function qHTML(q,i){
+var d=q.d,m=Q.mode,h='<div class="qi'+(Q.done?(q.ok?' ok':' bad'):'')+'"><div class="qno">'+(i+1)+'</div><div class="qb">';
+var inp='<div><input id="in'+i+'" '+(Q.done?'disabled ':'')+'value="'+esc(q.ans)+'" placeholder="輸入拼法" autocomplete="off" autocapitalize="off" spellcheck="false"></div>';
+if(m==1)h+='<button class="act" onclick="speak(\''+d[1]+'\')">🔊 播放單字</button>'+inp;
+else if(m==2)h+='<div class="df">'+mask(d)+'</div>'+inp;
+else h+='<div class="sen">'+q.s.replace("___",slotHTML(q,i))+'</div>';
+if(Q.done)h+=exHTML(q);
+return h+'</div></div>'}
+function exHTML(q){var d=q.d;
+var h='<div class="ex"><div>'+(q.ok?'✅ 答對了':'❌ 你的答案：'+(esc(q.ans)||'（未作答）'))+'</div>';
+h+='<div><b>正確答案：'+(Q.mode==3?q.f:d[1])+'</b> <span class="tag">'+d[2]+'</span>　'+d[3]+'</div>';
+if(Q.mode==3)h+='<div class="df">'+q.s.replace("___","<b>"+q.f+"</b>")+'</div>';
+h+='<div class="df">'+d[4]+'</div><div class="dz">'+d[5]+'</div>';if(Q.mode<3)h+='<div class="df">例句：'+d[6]+'</div>';return h+'</div>'}
+function submitQ(){
+Q.qs.forEach(function(q,i){
+if(Q.mode<3){q.ans=document.getElementById("in"+i).value.trim();q.ok=q.ans.toLowerCase()==q.d[1].toLowerCase()}
+else q.ok=q.ans==q.f;
+if(!q.ok&&!WB.some(function(x){return x.w==q.d[1]&&x.m==Q.mode}))WB.push({w:q.d[1],m:Q.mode})});
+Q.done=true;saveWB();render();window.scrollTo(0,0)}
+function bankHTML(){var used=Q.qs.map(function(q){return q.ans});
+return '<div class="bank"><b style="color:var(--ac)">Word Bank</b>'+Q.bank.map(function(w){return '<span class="chip2'+(used.indexOf(w)>=0?' used':'')+'">'+w+'</span>'}).join("")+'</div>'}
+function slotHTML(q,i){
+if(Q.done)return '<span class="slot fill">'+(q.ans||"&emsp;&emsp;")+'</span>';
+var used=Q.qs.map(function(x){return x.ans});
+return '<select class="dd" onchange="setAns('+i+',this.value)"><option value="">請選擇</option>'+Q.bank.slice().sort().map(function(w){return '<option value="'+w+'"'+(q.ans==w?' selected':'')+(used.indexOf(w)>=0&&q.ans!=w?' disabled':'')+'>'+w+'</option>'}).join("")+'</select>'}
+function setAns(i,w){if(Q.done)return;Q.qs[i].ans=w;var y=window.scrollY;render();window.scrollTo(0,y)}
+function wrongHTML(){
+if(!WB.length)return '<div class="empty">目前沒有錯題 🎉<br>測驗答錯的題目會自動收進這裡。</div>';
+var tn=["","聽寫拼字","定義拼字","例句填空"];
+return '<div class="qhead"><span>共 '+WB.length+' 題（存在這個瀏覽器）</span><button class="act" onclick="WB=[];saveWB();render()">清空錯題本</button></div>'+WB.map(function(x,i){var d=D.filter(function(r){return r[1]==x.w})[0];return '<div class="qi bad"><div class="qb"><div><b class="wd2">'+d[1]+'</b> <span class="tag">'+d[2]+' · '+tn[x.m]+'</span> <button class="act" onclick="speak(\''+d[1]+'\')">🔊</button> <button class="act" onclick="WB.splice('+i+',1);saveWB();render()">移除</button></div><div><b>'+d[3]+'</b></div><div class="df">'+d[4]+'</div><div class="dz">'+d[5]+'</div></div></div>'}).join("")}
+newQ();
+</script>
+</body>
+</html>
